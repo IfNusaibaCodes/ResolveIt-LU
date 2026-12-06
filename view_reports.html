@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <title>ResolveIt LU - View Reports</title>
+</head>
+<body class="min-h-dvh flex flex-col bg-stone-100 text-stone-900 antialiased selection:bg-teal-700/15 selection:text-teal-900">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-teal-700 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:outline-none focus:ring-2 focus:ring-teal-700 focus:ring-offset-2 focus:ring-offset-stone-100">
+        Skip to main content
+    </a>
+
+    <header class="sticky top-0 z-40 border-b border-stone-950/[0.08] bg-white shadow-[0_1px_2px_0_rgba(28,25,23,0.04)]">
+        <div class="mx-auto flex w-full max-w-5xl flex-col gap-3 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+            <a href="index.html" class="group inline-flex items-center gap-3 self-start rounded-lg py-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 focus-visible:ring-offset-white">
+                <span class="flex size-8 shrink-0 items-center justify-center rounded-lg bg-teal-700 text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.22)] transition-transform duration-200 ease-out group-hover:scale-[1.03] group-active:scale-[0.97] motion-reduce:transition-none motion-reduce:transform-none" aria-hidden="true">
+                    <svg class="size-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4.5 10.5 8 14l7.5-8" />
+                    </svg>
+                </span>
+                <span class="flex flex-col">
+                    <span class="text-base font-semibold leading-tight tracking-tight text-stone-900">ResolveIt LU</span>
+                    <span class="text-xs leading-tight text-stone-600">Report it. Track it. Fix it.</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary">
+                <ul class="flex flex-wrap items-center gap-1">
+                    <li>
+                        <a href="index.html" class="inline-flex h-9 items-center rounded-lg px-3.5 text-sm font-medium text-stone-700 transition-[transform,background-color,color] duration-200 ease-out hover:bg-stone-100 hover:text-stone-900 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 focus-visible:ring-offset-white motion-reduce:transition-none motion-reduce:active:scale-100">
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="report_issue.html" class="inline-flex h-9 items-center rounded-lg px-3.5 text-sm font-medium text-stone-700 transition-[transform,background-color,color] duration-200 ease-out hover:bg-stone-100 hover:text-stone-900 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 focus-visible:ring-offset-white motion-reduce:transition-none motion-reduce:active:scale-100">
+                            Report an Issue
+                        </a>
+                    </li>
+                    <li>
+                        <a href="view_reports.html" aria-current="page" class="inline-flex h-9 items-center rounded-lg bg-teal-700/10 px-3.5 text-sm font-semibold text-teal-800 ring-1 ring-inset ring-teal-700/20 transition-[transform,background-color,color] duration-200 ease-out active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 focus-visible:ring-offset-white motion-reduce:transition-none motion-reduce:active:scale-100">
+                            View Reports
+                        </a>
+                    </li>
+                    <li>
+                        <a href="know_more.html" class="inline-flex h-9 items-center rounded-lg px-3.5 text-sm font-medium text-stone-700 transition-[transform,background-color,color] duration-200 ease-out hover:bg-stone-100 hover:text-stone-900 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 focus-visible:ring-offset-white motion-reduce:transition-none motion-reduce:active:scale-100">
+                            Know More
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="mx-auto w-full max-w-5xl flex-1 space-y-8 px-4 py-8 sm:space-y-10 sm:px-6 sm:py-12">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div class="space-y-1.5">
+                <p class="text-xs font-semibold uppercase tracking-wider text-stone-600">
+                    Issue Tracker
+                </p>
+                <h1 class="text-2xl font-semibold leading-tight tracking-tight text-balance text-stone-900 sm:text-3xl">
+                    Reported Issues
+                </h1>
+                <p class="text-sm leading-relaxed text-stone-700">
+                    Here you can view issues reported by users.
+                </p>
+            </div>
+            <a href="report_issue.html" class="inline-flex h-10 shrink-0 items-center justify-center self-start rounded-lg bg-teal-700 px-5 text-sm font-semibold text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2),0_1px_2px_0_rgba(15,118,110,0.24)] transition-[transform,background-color] duration-200 ease-out hover:-translate-y-0.5 hover:bg-teal-800 active:translate-y-0 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 focus-visible:ring-offset-stone-100 sm:self-auto motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:active:scale-100">
+                Report an Issue
+            </a>
+        </div>
+
+        <section aria-label="Issue Summary" class="overflow-hidden rounded-2xl border border-stone-950/[0.08] bg-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.9),0_1px_2px_0_rgba(28,25,23,0.04),0_6px_16px_-4px_rgba(28,25,23,0.06)]">
+            <div class="grid grid-cols-1 divide-y divide-stone-950/[0.07] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                <article class="p-6 transition-colors duration-200 ease-out hover:bg-stone-50/80 motion-reduce:transition-none">
+                    <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-600">Total Issues</h2>
+                    <p class="mt-2 text-3xl font-semibold leading-none tracking-tight tabular-nums text-stone-900">12</p>
+                </article>
+
+                <article class="p-6 transition-colors duration-200 ease-out hover:bg-stone-50/80 motion-reduce:transition-none">
+                    <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-600">Pending Issues</h2>
+                    <p class="mt-2 text-3xl font-semibold leading-none tracking-tight tabular-nums text-stone-900">5</p>
+                </article>
+
+                <article class="p-6 transition-colors duration-200 ease-out hover:bg-stone-50/80 motion-reduce:transition-none">
+                    <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-600">Resolved Issues</h2>
+                    <p class="mt-2 text-3xl font-semibold leading-none tracking-tight tabular-nums text-teal-800">7</p>
+                </article>
+            </div>
+        </section>
+
+        <section aria-label="Reported Issues List" class="overflow-hidden rounded-2xl border border-stone-950/[0.08] bg-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.9),0_1px_2px_0_rgba(28,25,23,0.04),0_6px_16px_-4px_rgba(28,25,23,0.06)]">
+            <div class="overflow-x-auto">
+                <table class="w-full min-w-[540px] border-collapse text-left">
+                    <thead class="border-b border-stone-950/[0.08] bg-stone-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-3.5 text-xs font-semibold uppercase tracking-wider text-stone-600">
+                                Issue Title
+                            </th>
+                            <th scope="col" class="px-6 py-3.5 text-xs font-semibold uppercase tracking-wider text-stone-600">
+                                Category
+                            </th>
+                            <th scope="col" class="px-6 py-3.5 text-xs font-semibold uppercase tracking-wider text-stone-600">
+                                Location
+                            </th>
+                            <th scope="col" class="px-6 py-3.5 text-xs font-semibold uppercase tracking-wider text-stone-600">
+                                Status
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="divide-y divide-stone-950/[0.07]">
+                        <tr class="transition-colors duration-200 ease-out hover:bg-stone-50/90 motion-reduce:transition-none">
+                            <td class="px-6 py-4 text-sm font-medium text-stone-900">Broken Fan</td>
+                            <td class="px-6 py-4 text-sm text-stone-700">Electricity</td>
+                            <td class="px-6 py-4 text-sm tabular-nums text-stone-700">RAB 306</td>
+                            <td class="px-6 py-4 text-sm font-medium text-stone-900">
+                                <span class="inline-flex items-center gap-2">
+                                    <span class="size-2 shrink-0 rounded-full bg-amber-600" aria-hidden="true"></span>
+                                    <span>Pending</span>
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr class="transition-colors duration-200 ease-out hover:bg-stone-50/90 motion-reduce:transition-none">
+                            <td class="px-6 py-4 text-sm font-medium text-stone-900">Wi-Fi Not Working</td>
+                            <td class="px-6 py-4 text-sm text-stone-700">Internet</td>
+                            <td class="px-6 py-4 text-sm tabular-nums text-stone-700">ACL 2</td>
+                            <td class="px-6 py-4 text-sm font-medium text-stone-900">
+                                <span class="inline-flex items-center gap-2">
+                                    <span class="size-2 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                                    <span>In Progress</span>
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr class="transition-colors duration-200 ease-out hover:bg-stone-50/90 motion-reduce:transition-none">
+                            <td class="px-6 py-4 text-sm font-medium text-stone-900">Damaged Desk</td>
+                            <td class="px-6 py-4 text-sm text-stone-700">Furniture</td>
+                            <td class="px-6 py-4 text-sm tabular-nums text-stone-700">RKB 105</td>
+                            <td class="px-6 py-4 text-sm font-medium text-stone-900">
+                                <span class="inline-flex items-center gap-2">
+                                    <span class="size-2 shrink-0 rounded-full bg-emerald-700" aria-hidden="true"></span>
+                                    <span>Resolved</span>
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section aria-label="Additional Actions" class="overflow-hidden rounded-2xl border border-stone-950/[0.08] bg-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.9),0_1px_2px_0_rgba(28,25,23,0.04),0_6px_16px_-4px_rgba(28,25,23,0.06)]">
+            <div class="grid grid-cols-1 divide-y divide-stone-950/[0.07] md:grid-cols-2 md:divide-x md:divide-y-0">
+                <article class="space-y-2 border-l-[3px] border-l-amber-700 bg-stone-50/70 p-6">
+                    <h2 class="text-xs font-semibold uppercase tracking-wider text-amber-900">Important Notice</h2>
+                    <p class="text-sm leading-relaxed text-stone-700">
+                        Please provide accurate information when reporting an issue. This helps solve problems faster.
+                    </p>
+                </article>
+
+                <article class="flex flex-col justify-between gap-4 p-6">
+                    <div class="space-y-1.5">
+                        <h2 class="text-base font-semibold tracking-tight text-stone-900">Want to Report a New Issue?</h2>
+                        <p class="text-sm leading-relaxed text-stone-700">
+                            Help improve your environment by reporting a problem.
+                        </p>
+                    </div>
+                    <div>
+                        <a href="report_issue.html" class="inline-flex h-10 items-center justify-center rounded-lg bg-teal-700 px-5 text-sm font-semibold text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2),0_1px_2px_0_rgba(15,118,110,0.24)] transition-[transform,background-color] duration-200 ease-out hover:-translate-y-0.5 hover:bg-teal-800 active:translate-y-0 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2 focus-visible:ring-offset-white motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:active:scale-100">
+                            Report an Issue
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-auto border-t border-stone-950/[0.08] bg-stone-50">
+        <div class="mx-auto flex w-full max-w-5xl flex-col gap-2 px-4 py-6 text-sm text-stone-600 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+            <p>&copy; <span class="tabular-nums">2026</span> ResolveIt LU | Speak up for a better environment.</p>
+            <p class="text-xs text-stone-600">Leading University, Sylhet</p>
+        </div>
+    </footer>
+</body>
+</html>
